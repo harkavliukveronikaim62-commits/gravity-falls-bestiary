@@ -1,0 +1,14 @@
+[
+  { "id": 1, "name": "Gnomes", "kind": ["Гноми"], "emoji": "🧙", "danger": 3, "about": "Крихітні бородаті істоти. Живуть купою, обожнюють нову Королеву.", "image": ["img/gnomes.jpg"] },
+  { "id": 2, "name": "Multi-Bear", "kind": ["Ведмідь", "Мутант"], "emoji": "🐻", "danger": 4, "about": "Ведмідь із багатьма головами й лише одним поганим настроєм.", "image": ["img/multibear.webp"] },
+  { "id": 3, "name": "Gobblewonker", "kind": ["Озерний монстр"], "emoji": "🦕", "danger": 2, "about": "Гігант з озера. Виявився механічним, але легенда вже жила своїм життям.", "image": ["img/gobblewonker.jpg"] },
+  { "id": 4, "name": "Manotaurs", "kind": ["Манотаври"], "emoji": "🐂", "danger": 3, "about": "Напівлюди-напівбики. Стережуть печеру і дуже ображаються на глузування.", "image": ["img/manotavrs.webp"] },
+  { "id": 5, "name": "Gremloblin", "kind": ["Гремлобін"], "emoji": "👹", "danger": 5, "about": "Дикий і вкрай голосний. Не підходити, не годувати, не сперечатися.", "image": ["img/gremloblin.jpg"] },
+  { "id": 6, "name": "Bill Cipher", "kind": ["Демон снів"], "emoji": "🔺", "danger": 5, "about": "Жовтий трикутник з одним оком. Пропонує угоди. Не погоджуйтесь.", "image": ["img/bill.webp"] },
+  { "id": 7, "name": "Shapeshifter", "kind": ["Перевертень"], "emoji": "🎭", "danger": 3, "about": "Приймає чужий вигляд. Перевіряйте друзів питанням, яке знаєте лише ви.", "image": ["img/shapeshifter.webp"] },
+  { "id": 8, "name": "Time Baby", "kind": ["Страж часу"], "emoji": "👶", "danger": 4, "about": "Дитина, що стежить за часовою лінією. Не любить, коли її ламають.", "image": ["img/timebaby.jpg"] },
+  { "id": 9, "name": "Hide-Behind", "kind": ["Підкрадайло"], "emoji": "🌲", "danger": 4, "about": "Завжди ховається за чимось. Якщо озирнулися, він уже за іншою річчю.", "image": ["img/hidebehind.jpg"] },
+  { "id": 10, "name": "Lilliputtians", "kind": ["Ліліпутти"], "emoji": "⛳", "danger": 2, "about": "Крихітний народ з поля для міні-гольфу. Мають власну війну і власні закони.", "image": ["img/lilliputtians.webp"] },
+  { "id": 11, "name": "Eyebats", "kind": ["Очелиси"], "emoji": "🦇", "danger": 2, "about": "Літаючі очі. Забуваються так само швидко, як їх бачать.", "image": ["img/eyebats.webp"] },
+  { "id": 12, "name": "Wax Figures", "kind": ["Воскові фігури"], "emoji": "🕯️", "danger": 4, "about": "Музейні експонати, які вночі виходять погуляти.", "image": ["img/waxfigures.webp"] }
+]
