@@ -1,0 +1,339 @@
+{
+ "1": {
+  "about": "The series' main antagonist, an all-powerful dream demon from a world of flat shapes.",
+  "details": "The main antagonist: an all-powerful mind demon from a two-dimensional world. A one-eyed yellow triangle who loves to offer deals.",
+  "kind": [
+   "Mind demon"
+  ],
+  "p": "People's minds and Gravity Falls during Weirdmageddon",
+  "t": [
+   "Makes deals with people",
+   "Possesses other bodies",
+   "Comes from a world of flat shapes"
+  ],
+  "f": "Memory erasure: it is what destroyed him",
+  "tip": "Erase his memory with Ford's device"
+ },
+ "2": {
+  "about": "A cosmic interdimensional being that Bill Cipher turns to before he vanishes.",
+  "details": "A cosmic interdimensional being. Bill Cipher calls out to it before he disappears.",
+  "kind": [
+   "Cosmic being",
+   "Interdimensional being"
+  ],
+  "p": "Space and other dimensions",
+  "t": [
+   "Exists outside our reality",
+   "Mentioned as Bill vanishes"
+  ]
+ },
+ "3": {
+  "about": "A giant baby from the future who controls the flow of time.",
+  "details": "A giant baby from the future. He guards the flow of time and makes sure nobody breaks it.",
+  "kind": [
+   "Time guardian"
+  ],
+  "p": "The future, outside the normal flow of time",
+  "t": [
+   "Keeps order in time",
+   "Gigantic size"
+  ],
+  "f": "Someone breaking the flow of time"
+ },
+ "4": {
+  "about": "A cupid who uses magic potions to pair people up.",
+  "details": "A cupid who uses magic potions to bring couples together.",
+  "kind": [
+   "Cupid"
+  ],
+  "p": "Around Gravity Falls",
+  "t": [
+   "Brews love potions",
+   "Pairs people up with magic"
+  ]
+ },
+ "5": {
+  "about": "Bill Cipher's closest demons, who serve him during Weirdmageddon.",
+  "details": "Bill Cipher's inner circle of demons during Weirdmageddon. The Eyebats are counted among their fellow minions.",
+  "kind": [
+   "Demons",
+   "Bill's henchmen"
+  ],
+  "p": "Gravity Falls during Weirdmageddon",
+  "t": [
+   "Serve Bill Cipher",
+   "Five well-known henchmen",
+   "Each has its own look and character"
+  ]
+ },
+ "6": {
+  "about": "Flying eyes that serve Bill Cipher.",
+  "details": "Flying eye creatures. In the series they are counted among Bill Cipher's henchmen during Weirdmageddon.",
+  "kind": [
+   "Weirdmageddon henchmen",
+   "Eyebats"
+  ],
+  "p": "The skies over Gravity Falls during Weirdmageddon",
+  "t": [
+   "Fly in flocks",
+   "Serve Bill Cipher",
+   "Made of one big eye and wings"
+  ]
+ },
+ "7": {
+  "about": "Small forest dwellers (including Jeff and Shmebulock) who can merge into one giant monster.",
+  "details": "Small forest dwellers, including Jeff and Shmebulock. They can merge into a giant monster.",
+  "kind": [
+   "Gnomes",
+   "Forest monster"
+  ],
+  "p": "The forest near Gravity Falls",
+  "t": [
+   "Live in a big community",
+   "Merge into a giant gnome"
+  ],
+  "f": "Leaf blowers",
+  "tip": "Blow them away with a leaf blower"
+ },
+ "8": {
+  "about": "Aggressive half-man, half-bull creatures obsessed with masculinity.",
+  "details": "Aggressive half-man, half-bull creatures, obsessed with manliness and competing over everything.",
+  "kind": [
+   "Manotaurs",
+   "Forest monster"
+  ],
+  "p": "The forest near Gravity Falls",
+  "t": [
+   "Half man, half bull",
+   "Compete to be the manliest"
+  ]
+ },
+ "9": {
+  "about": "A huge eight-headed bear who adores pop music.",
+  "details": "A huge bear with eight heads who adores pop music.",
+  "kind": [
+   "Multi-Bear",
+   "Forest monster"
+  ],
+  "p": "The forest near Gravity Falls",
+  "t": [
+   "Eight heads",
+   "Loves pop music",
+   "His favorite song is “Disco Girl”"
+  ],
+  "tip": "Spare him: he only asks to hear his favorite song first"
+ },
+ "10": {
+  "about": "A gremlin-goblin hybrid whose gaze shows its victim their worst nightmare.",
+  "details": "A hybrid of a gremlin and a goblin. Its gaze shows the victim their worst nightmare.",
+  "kind": [
+   "Gremloblin",
+   "Forest monster"
+  ],
+  "p": "The forest and hills near Gravity Falls",
+  "t": [
+   "Its gaze shows your worst nightmare",
+   "A gremlin–goblin hybrid"
+  ],
+  "tip": "Don't look it in the eyes"
+ },
+ "11": {
+  "about": "A mysterious forest monster that always stays out of people's sight.",
+  "details": "A mysterious forest monster that always keeps out of people's sight.",
+  "kind": [
+   "Hide-Behind",
+   "Forest monster"
+  ],
+  "p": "The forest near Gravity Falls",
+  "t": [
+   "Always hides behind your back",
+   "Almost nobody has seen it up close"
+  ],
+  "f": "Being seen by people"
+ },
+ "12": {
+  "about": "A plesiosaur from the local lake that turned out to be a robot built by old McGucket.",
+  "details": "The lake plesiosaur. It turned out to be a robot built by Old Man McGucket.",
+  "kind": [
+   "Gobblewonker",
+   "Lake monster"
+  ],
+  "p": "The lake near Gravity Falls",
+  "t": [
+   "The one the twins found was a robot",
+   "Built by McGucket",
+   "A real Gobblewonker lives in the lake too"
+  ],
+  "tip": "Find out it is McGucket's robot"
+ },
+ "13": {
+  "about": "A dangerous experiment of Ford's, able to take the form of any creature.",
+  "details": "A dangerous experiment of Ford's. It can take the form of any creature.",
+  "kind": [
+   "Shapeshifter"
+  ],
+  "p": "Ford's lab",
+  "t": [
+   "Takes the shape of any creature",
+   "Result of Ford's experiment"
+  ]
+ },
+ "15": {
+  "about": "Spirits of the dead, such as the lumberjack Archibald Corduroy and the couple who used to own the convenience store.",
+  "details": "Spirits of the dead. The best known are the lumberjack Archibald Corduroy and the couple who once owned the convenience store.",
+  "kind": [
+   "Ghosts",
+   "Spirits"
+  ],
+  "p": "The forest, an old convenience store and the Northwest mansion",
+  "t": [
+   "Ghosts of the lumberjack and the store couple",
+   "Appear in individual episodes"
+  ]
+ },
+ "16": {
+  "about": "Haughty magical creatures whose hair protects against Bill Cipher's magic.",
+  "details": "Haughty magical creatures. Their hair protects against Bill Cipher's magic.",
+  "kind": [
+   "Unicorns"
+  ],
+  "p": "The forest near Gravity Falls",
+  "t": [
+   "Proud and vain",
+   "Their hair protects against Bill's magic"
+  ]
+ },
+ "17": {
+  "about": "Underwater dwellers, among them Mermando.",
+  "details": "Underwater dwellers. One of them is named Mermando.",
+  "kind": [
+   "Mermaids"
+  ],
+  "p": "The lake and the town pool",
+  "t": [
+   "Live underwater",
+   "Mermando is the best known"
+  ]
+ },
+ "18": {
+  "about": "The undead that Dipper accidentally raised in season two.",
+  "details": "Risen corpses. Dipper accidentally summoned them with a spell in the second season.",
+  "kind": [
+   "Zombies"
+  ],
+  "p": "The Mystery Shack",
+  "t": [
+   "Raised by Dipper's spell",
+   "Spread by biting",
+   "Weakness: three-part harmony"
+  ],
+  "f": "Perfect three-part harmony",
+  "tip": "Sing together in perfect three-part harmony; the zombie curse is cured by formaldehyde and cinnamon"
+ },
+ "19": {
+  "about": "Tiny people who live inside a mini-golf course.",
+  "details": "Tiny golf-ball-headed people who live inside the mini-golf course.",
+  "kind": [
+   "Lilliputtians"
+  ],
+  "p": "The town's mini-golf course",
+  "t": [
+   "Golf-ball heads",
+   "Live inside the course",
+   "Each faction thinks its hole is the best"
+  ]
+ },
+ "21": {
+  "about": "A self-aware AI from a dating simulator that can move between screens.",
+  "details": "A self-aware artificial intelligence from a dating simulator. It can travel between screens.",
+  "kind": [
+   "Artificial intelligence",
+   "Virtual being"
+  ],
+  "p": "A dating sim, then any screen",
+  "t": [
+   "Self-aware AI",
+   "Travels between screens"
+  ]
+ },
+ "22": {
+  "about": "A fighter from an arcade game who came to life in the real world.",
+  "details": "A fighter from an arcade game. He came to life in the real world.",
+  "kind": [
+   "Fighter",
+   "Virtual being"
+  ],
+  "p": "An arcade game, then the real world",
+  "t": [
+   "A fighter from a game",
+   "Came to life in the real world"
+  ]
+ },
+ "23": {
+  "about": "Living exhibits of the Mystery Shack that tried to kill Grunkle Stan.",
+  "details": "Living exhibits of the Mystery Shack. They tried to kill Grunkle Stan.",
+  "kind": [
+   "Cursed wax figures",
+   "Wax figures"
+  ],
+  "p": "The Mystery Shack",
+  "t": [
+   "Wax exhibits",
+   "Tried to kill Grunkle Stan"
+  ],
+  "tip": "Melt the wax"
+ },
+ "24": {
+  "about": "A monster made of discarded unpopular candy.",
+  "details": "A monster made of thrown-away, unpopular candy. It shows up at Summerween.",
+  "kind": [
+   "Summerween Trickster",
+   "Pumpkin creature"
+  ],
+  "p": "Around Gravity Falls during Summerween",
+  "t": [
+   "Made of discarded candy",
+   "Shows up at Summerween"
+  ]
+ },
+ "25": {
+  "about": "Copies printed by a magic copier (including Tyrone and Paper Jam Dipper).",
+  "details": "Copies of Dipper printed by a magic copier. Among them are Tyrone and Paper Jam Dipper.",
+  "kind": [
+   "Clones",
+   "Copies"
+  ],
+  "p": "The Mystery Shack",
+  "t": [
+   "Made by a magic copier",
+   "Among them Tyrone and Paper Jam Dipper"
+  ]
+ },
+ "27": {
+  "about": "Tiny winged magical creatures who quietly live near people.",
+  "details": "Winged magical creatures from folklore. You can spot them in the journals and in the background of some episodes.",
+  "kind": [
+   "Fairies",
+   "Tooth fairies",
+   "Magical creatures"
+  ],
+  "p": "Forests and places near people's homes",
+  "t": [
+   "Winged",
+   "Tooth fairies belong to this group"
+  ]
+ },
+ "28": {
+  "about": "A living mailbox that knows all the town's secrets.",
+  "details": "A living object that knows every secret. Ask it the right way and it will tell you plenty.",
+  "kind": [
+   "Mailbox",
+   "Living object"
+  ],
+  "p": "The town of Gravity Falls",
+  "t": [
+   "Knows all the town's secrets",
+   "Will talk if you ask the right way"
+  ]
+ }
+}
