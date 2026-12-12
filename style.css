@@ -1,0 +1,120 @@
+:root {
+  --leather: #2e1b10;
+  --leather-2: #4a2c19;
+  --paper: #eadcb8;
+  --ink: #231a12;
+  --gold: #d1a62c;
+  --pine: #1f4a3a;
+  --danger: #a3321f;
+  --gap: 1.5rem;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--paper);
+  font-family: "IM Fell English", Georgia, serif;
+  background:
+    repeating-linear-gradient(45deg, rgba(0,0,0,.12) 0 2px, transparent 2px 7px),
+    linear-gradient(160deg, var(--leather-2), var(--leather));
+}
+header { text-align: center; padding: 2.5rem 1rem 1rem; }
+h1 {
+  margin: .5rem 0 .25rem;
+  font-size: clamp(2rem, 6vw, 3.6rem);
+  color: var(--gold);
+  letter-spacing: .02em;
+}
+.sub { margin: 0; font-family: Caveat, "Comic Sans MS", cursive; font-size: 1.5rem; opacity: .9; }
+.sigil {
+  width: 64px; height: 56px; margin: 0 auto;
+  background: var(--gold);
+  clip-path: polygon(50% 0, 100% 100%, 0 100%);
+  display: grid; place-items: end center; padding-bottom: 14px;
+}
+.sigil span { width: 18px; height: 18px; border-radius: 50%; background: var(--leather); box-shadow: inset 0 0 0 4px var(--paper); }
+
+.search { max-width: 30rem; margin: 1.5rem auto 0; text-align: left; }
+.search label { display: block; margin-bottom: .3rem; font-family: Caveat, cursive; font-size: 1.4rem; color: var(--gold); }
+.search input {
+  width: 100%;
+  padding: .75rem 1rem;
+  font: inherit; font-size: 1.15rem;
+  color: var(--ink); background: var(--paper);
+  border: 2px solid var(--gold); border-radius: 4px;
+}
+.search input:focus-visible { outline: 3px solid var(--paper); outline-offset: 2px; }
+
+main { max-width: 72rem; margin: 0 auto; padding: 1.5rem 1rem 4rem; }
+
+#detail {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(12rem, 20rem) 1fr;
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+  padding: 1.5rem;
+  color: var(--ink);
+  background: var(--paper);
+  border: 2px solid var(--gold);
+  border-radius: 4px;
+  box-shadow: 0 8px 20px rgba(0,0,0,.5);
+}
+#detail[hidden] { display: none; }
+#detail .picture { aspect-ratio: 4 / 3; }
+#detail h2 { margin: 0; font-size: 2rem; }
+#detail p { line-height: 1.5; }
+#detail .lead { font-weight: bold; }
+#detail .close { position: absolute; top: .75rem; right: .75rem; margin: 0; padding: .3rem .9rem; font-size: 1rem; }
+@media (max-width: 40rem) {
+  #detail { grid-template-columns: 1fr; padding-top: 3rem; }
+}
+
+#list {
+  list-style: none; margin: 0; padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+  gap: var(--gap);
+}
+.card {
+  position: relative;
+  padding: 1.25rem 1rem 1rem;
+  color: var(--ink);
+  background: var(--paper);
+  border: 1px solid #b59d62;
+  border-radius: 3px;
+  box-shadow: 0 6px 14px rgba(0,0,0,.45);
+  cursor: pointer;
+}
+.card:nth-child(odd) { transform: rotate(-.8deg); }
+.card:nth-child(even) { transform: rotate(.7deg); }
+.card:hover { border-color: var(--gold); }
+.card:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+.card::before {
+  content: ""; position: absolute; top: -10px; left: 50%;
+  width: 5rem; height: 1.4rem; translate: -50% 0;
+  background: rgba(209,166,44,.55);
+}
+.picture {
+  width: 100%; aspect-ratio: 4 / 3; object-fit: cover;
+  border: 4px solid #fff8e4; background: #d9c898;
+  display: grid; place-items: center; font-size: 3.5rem;
+}
+.name { margin: .8rem 0 .1rem; font-size: 1.5rem; }
+.kind { margin: 0; font-family: Caveat, cursive; font-size: 1.3rem; color: var(--pine); }
+.about { margin: .5rem 0; font-size: 1rem; line-height: 1.4; }
+.danger { margin: 0; font-size: .95rem; color: var(--danger); }
+
+button {
+  display: block; margin: 2rem auto 0;
+  padding: .7rem 2rem;
+  font: inherit; font-size: 1.2rem;
+  color: var(--ink); background: var(--gold);
+  border: 2px solid var(--paper); border-radius: 4px; cursor: pointer;
+}
+button:hover:not(:disabled) { background: #e8c455; }
+button:focus-visible { outline: 3px solid var(--paper); outline-offset: 3px; }
+button:disabled { opacity: .5; cursor: default; }
+button[hidden] { display: none; }
+#status { text-align: center; font-family: Caveat, cursive; font-size: 1.4rem; min-height: 1.5em; }
+#status.error { color: #ff9d8a; }
